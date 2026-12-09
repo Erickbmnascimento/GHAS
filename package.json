@@ -6,7 +6,7 @@
   "description": "GH-500 dependency graph training",
   "dependencies": {
     "express": "4.21.2",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "axios": "1.7.9"
   }
 }
