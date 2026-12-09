@@ -1,0 +1,12 @@
+
+{
+  "name": "gh500-study-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GH-500 dependency graph training",
+  "dependencies": {
+    "express": "4.21.2",
+    "lodash": "4.17.21",
+    "axios": "1.7.9"
+  }
+}
