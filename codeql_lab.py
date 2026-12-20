@@ -10,12 +10,10 @@ def get_user():
 
     conn = sqlite3.connect("lab.db")
 
-    query = (
-        "SELECT * FROM users WHERE id = "
-        + user_id
-    )
-
-    result = conn.execute(query).fetchall()
+    result = conn.execute(
+        "SELECT * FROM users WHERE id = ?",
+        (user_id,)
+    ).fetchall()
 
     conn.close()
 
