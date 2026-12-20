@@ -1,5 +1,5 @@
 import sqlite3
-from flask import Flask, request
+from flask import Flask, request, escape
 
 app = Flask(__name__)
 
@@ -26,4 +26,4 @@ def get_user():
 def welcome():
     name = request.args.get("name", "")
 
-    return "<h1>Welcome " + name + "</h1>"
+    return "<h1>Welcome " + escape(name) + "</h1>"
